@@ -5,8 +5,6 @@
 > **Why this repository only contains a README**
 >
 > The source code of this project is kept in a private repository. Since the tool is a remote administration tool (RAT), I don't think it's appropriate to publish it openly, so this repository exists only to document the project. I use Git for version control and to keep a record of how the project evolves.
->
-> If you'd like to review the code or the technical documentation, I'm happy to grant read access to the private repository or walk you through the project in a controlled environment.
 
 ---
 
