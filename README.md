@@ -23,6 +23,13 @@ I started the project on my own initiative, outside of any academic requirement.
 | 3.0 | Post-thesis | Full rewrite of the communication core and internal architecture. |
 | 3.1 | Post-thesis | TLS 1.3 encrypted transport over port 443. |
 | 3.2.1 | Post-thesis | Full-featured remote file manager. |
+| 3.2.1.2 | Post-thesis | Bug fixes for the initial File Manager release. |
+| 3.2.1.3 | Post-thesis | Rename, Delete, CreateFolder, Upload, Search, ZipDownload, DownloadFolder. |
+| 3.2.1.4 | Post-thesis | Back/Forward navigation, status bar, drag & drop upload, double-click, folder sizes. |
+| 3.2.1.5 | Post-thesis | Icons fix, recursive download fix, UI improvements. |
+| 3.2.1.6 | Post-thesis | Execute, Open Remotely, download fix. |
+| 3.2.1.7 | Post-thesis | Attributes submenu, toolbar, navigate up. |
+| 3.2.1.8 | Post-thesis | Properties dialog: enable checkboxes, adjusted height. |
 | 3.2.1.9 | Post-thesis | Connection panel: country flags, latency, reorganized columns. |
 
 ### Main changes in v3.0
