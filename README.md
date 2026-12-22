@@ -23,6 +23,7 @@ I started the project on my own initiative, outside of any academic requirement.
 | 3.0 | Post-thesis | Full rewrite of the communication core and internal architecture. |
 | 3.1 | Post-thesis | TLS 1.3 encrypted transport over port 443. |
 | 3.2.1 | Post-thesis | Full-featured remote file manager. |
+| 3.2.1.9 | Post-thesis | Connection panel: country flags, latency, reorganized columns. |
 
 ### Main changes in v3.0
 
@@ -52,7 +53,15 @@ Windows Explorer–style remote file manager:
 - Multi-selection, keyboard shortcuts (F5/F2/Del/Backspace/Enter/Ctrl+C), mouse back/forward
 - File transfers tab with progress bars
 - Console improvements: command history, colored output
-- Connections panel: colored rows, OS/Username columns
+- Connections panel: country flag icons, latency display, colored rows, proper selection highlighting
+
+### v3.2.1.9 — Connection Panel
+
+- Country flag icons rendered via WIC and GDI custom draw (243 embedded PNGs)
+- Removed redundant OS and Username columns
+- Ping renamed to Latency
+- Columns reorganized: Name, IP, PC, OS, Location, Latency, Active Window, Install Date
+- Row colors: green (connected), red (disconnected), system highlight on selection
 
 ## Architecture
 
@@ -72,7 +81,8 @@ Windows Explorer–style remote file manager:
 │   │   ├── window_console.rs          # Remote console
 │   │   ├── window_monitor.rs          # Remote screen viewer
 │   │   ├── window_cam.rs              # Remote camera viewer
-│   │   └── window_filemanager.rs      # Remote file manager
+│   │   ├── window_filemanager.rs      # Remote file manager
+│   │   └── flags.rs                   # Country flag icons (243 embedded PNGs)
 │   │
 │   └── conectivity/                   # Communication and protocol layer
 │       ├── server_conection.rs        # TLS 1.3 connection management
