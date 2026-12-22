@@ -23,14 +23,22 @@ I started the project on my own initiative, outside of any academic requirement.
 | 3.0 | Post-thesis | Full rewrite of the communication core and internal architecture. |
 | 3.1 | Post-thesis | TLS 1.3 encrypted transport over port 443. |
 | 3.2.1 | Post-thesis | Full-featured remote file manager. |
-| 3.2.1.2 | Post-thesis | Bug fixes for the initial File Manager release. |
-| 3.2.1.3 | Post-thesis | Rename, Delete, CreateFolder, Upload, Search, ZipDownload, DownloadFolder. |
-| 3.2.1.4 | Post-thesis | Back/Forward navigation, status bar, drag & drop upload, double-click, folder sizes. |
-| 3.2.1.5 | Post-thesis | Icons fix, recursive download fix, UI improvements. |
-| 3.2.1.6 | Post-thesis | Execute, Open Remotely, download fix. |
-| 3.2.1.7 | Post-thesis | Attributes submenu, toolbar, navigate up. |
-| 3.2.1.8 | Post-thesis | Properties dialog: enable checkboxes, adjusted height. |
-| 3.2.1.9 | Post-thesis | Connection panel: country flags, latency, reorganized columns. |
+
+<details>
+<summary>v3.2.1.x patch versions</summary>
+
+| Version | Summary |
+|---|---|
+| 3.2.1.2 | Bug fixes for the initial File Manager release. |
+| 3.2.1.3 | Rename, Delete, CreateFolder, Upload, Search, ZipDownload, DownloadFolder. |
+| 3.2.1.4 | Back/Forward navigation, status bar, drag & drop upload, double-click, folder sizes. |
+| 3.2.1.5 | Icons fix, recursive download fix, UI improvements. |
+| 3.2.1.6 | Execute, Open Remotely, download fix. |
+| 3.2.1.7 | Attributes submenu, toolbar, navigate up. |
+| 3.2.1.8 | Properties dialog: enable checkboxes, adjusted height. |
+| 3.2.1.9 | Connection panel: country flags, latency, reorganized columns. |
+
+</details>
 
 ### Main changes in v3.0
 
@@ -62,13 +70,65 @@ Windows Explorer–style remote file manager:
 - Console improvements: command history, colored output
 - Connections panel: country flag icons, latency display, colored rows, proper selection highlighting
 
-### v3.2.1.9 — Connection Panel
+<details>
+<summary><h3>v3.2.1.x — Patch details</h3></summary>
+
+#### v3.2.1.2 — Bug Fixing
+
+- Bug fixes for the initial File Manager release
+
+#### v3.2.1.3 — File Manager New Features
+
+- Inline rename with F2
+- Delete files and folders remotely
+- New directory creation
+- File upload to remote machine
+- File search within current directory
+- Download folders as compressed ZIP
+- Recursive folder download
+
+#### v3.2.1.4 — File Manager Improvements
+
+- Back/Forward navigation with mouse buttons
+- Status bar with item count and current path
+- Drag & drop upload support
+- Double-click open/execute
+- Folder sizes display
+- Context menu without selection
+- Download throttling for stability
+
+#### v3.2.1.5 — File Manager Polish
+
+- Correct file type icons display
+- Recursive folder download fix
+- General UI polish and stability
+
+#### v3.2.1.6 — Execute, Open Remotely
+
+- Run files remotely
+- Download to temp and auto-open locally
+- Download stability improvements
+
+#### v3.2.1.7 — Attributes, Toolbar, Navigate Up
+
+- Toggle Hidden/System/Read-only on remote files
+- Toolbar with quick-access buttons
+- Navigate to parent directory
+
+#### v3.2.1.8 — Properties Dialog Fix
+
+- Enable attribute checkboxes (Read-only, Hidden)
+- Adjusted dialog height for better layout
+
+#### v3.2.1.9 — Connection Panel
 
 - Country flag icons rendered via WIC and GDI custom draw (243 embedded PNGs)
 - Removed redundant OS and Username columns
 - Ping renamed to Latency
 - Columns reorganized: Name, IP, PC, OS, Location, Latency, Active Window, Install Date
 - Row colors: green (connected), red (disconnected), system highlight on selection
+
+</details>
 
 ## Architecture
 
